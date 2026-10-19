@@ -17,6 +17,8 @@ Run from the project root:
 import os
 import struct
 
+import utils.transport
+import utils.session
 CORPUS_DIR = "fuzz/corpus/create_vesting_stream"
 
 # Two distinct 32-byte address stand-ins
